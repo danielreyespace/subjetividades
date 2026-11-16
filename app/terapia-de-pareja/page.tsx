@@ -138,6 +138,9 @@ export default function TerapiaDeParejaPage() {
           ],
           moreTxt: 'Cómo funciona y qué esperar: la guía completa',
           moreHref: '/blog/terapia-de-pareja-como-funciona',
+          extraLinks: [
+            { txt: 'Después de una infidelidad: qué muestra la investigación', href: '/blog/infidelidad-reconstruir-pareja' },
+          ],
           valor: '$60.000',
           teamIntro: 'El equipo clínico de SUBJETIVIDADES atiende terapia de pareja. Todos son psicólogos clínicos con formación de excelencia y experiencia.',
           team: equipo,

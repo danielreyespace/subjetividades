@@ -16,6 +16,16 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'infidelidad-reconstruir-pareja',
+    title: 'Después de una infidelidad: lo que muestra la investigación sobre reconstruir la pareja',
+    excerpt:
+      'Qué dicen los estudios de seguimiento sobre las parejas que hacen terapia tras una infidelidad, cómo se organiza el tratamiento y por qué mantener el secreto empeora el pronóstico.',
+    date: '16 de noviembre, 2026',
+    readTime: '7 min',
+    category: 'Terapia de pareja',
+    lastModified: '2026-11-16',
+  },
+  {
     slug: 'estres-laboral-burnout-cuando-consultar',
     title: 'Estrés laboral y burnout: qué son y cuándo consultar',
     excerpt:
