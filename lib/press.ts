@@ -133,6 +133,15 @@ export const pressSections: PressSection[] = [
         action: 'Ver citación',
       },
       {
+        source: 'FLACSO · UNESCO',
+        date: '2022',
+        title: 'Grupo Asesor — Guía regional de EIS en entornos virtuales',
+        description:
+          'Integró el Grupo Asesor de la guía para docentes "Pedagogía de la Educación Integral de la Sexualidad (EIS) en instancias virtuales", como único representante de Chile, junto a especialistas de nueve países de América Latina. Publicada por FLACSO y la UNESCO (Oficina Santiago).',
+        href: 'https://www.flacso.org.ar/wp-content/uploads/2022/07/Guia-de-pedagogia-virtual-de-la-EIS-FLACSO-UNESCO.pdf',
+        action: 'Ver guía',
+      },
+      {
         source: 'FLACSO',
         date: '2019',
         title: 'Conferencia "La Pedagogía de la Sexualidad"',

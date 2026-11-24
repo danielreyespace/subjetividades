@@ -66,6 +66,7 @@ const schemaData = {
     'https://facso.uchile.cl/noticias/93053/daniel-reyes-el-caso-de-belen-y-la-educacion-sexual',
     'https://ediciones.uahurtado.cl/producto/politica-y-debates-en-educacion-sexual/',
     'https://unesdoc.unesco.org/ark:/48223/pf0000369032',
+    'https://www.flacso.org.ar/wp-content/uploads/2022/07/Guia-de-pedagogia-virtual-de-la-EIS-FLACSO-UNESCO.pdf',
   ],
 };
 
