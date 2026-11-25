@@ -202,6 +202,7 @@ export default function PressPage() {
             <a href="/blog">Blog</a>
             <a href="/blog/cuando-ir-al-psicologo">¿Cuándo ir al psicólogo?</a>
             <a href="/blog/terapia-de-pareja-como-funciona">Cómo funciona la terapia de pareja</a>
+            <a href="/encuadre">Encuadre y consentimiento</a>
             <a href="https://www.instagram.com/subjetividades.cl/" target="_blank" rel="noopener noreferrer">Instagram</a>
           </div>
         </footer>

@@ -32,6 +32,7 @@ export default function BlogLayout({ children }: { children: React.ReactNode }) 
           <a href="/terapia-adolescentes">Terapia para adolescentes</a>
           <a href="/prensa">Prensa</a>
           <a href="/blog">Blog</a>
+          <a href="/encuadre">Encuadre y consentimiento</a>
           <a href="https://www.instagram.com/subjetividades.cl/" target="_blank" rel="noopener noreferrer">Instagram</a>
         </div>
       </footer>

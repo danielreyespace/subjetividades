@@ -208,6 +208,19 @@
 .sj .lead-p+.lead-p{margin-top:16px}
 .sj .lead-p.first{color:#26231F}
 .sj .center{text-align:center}
+
+/* Encuadre / consentimiento */
+.sj .encsec{padding:26px 0;border-top:1px solid var(--rl)}
+.sj .encsec:first-child{padding-top:0;border-top:none}
+.sj .encsec h2.sec{display:flex;align-items:baseline;gap:12px;font-size:clamp(20px,2.4vw,26px)}
+.sj .encnum{font-size:13px;font-weight:700;letter-spacing:1px;color:var(--ac);flex:none;padding-top:2px}
+.sj .encbody{margin-top:14px}
+.sj .emg{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.sj .emg li{display:flex;align-items:baseline;gap:14px;border-left:3px solid var(--ac);padding:8px 0 8px 14px;background:#EAE7E0}
+.sj .emg-num{font-weight:800;color:var(--ink);font-size:17px;min-width:84px;flex:none}
+.sj .emg li span:last-child{font-size:14.5px;color:#403C36;line-height:1.45}
+.sj .encfoot{margin-top:34px;padding-top:20px;border-top:1px solid var(--rl);font-size:13.5px;color:var(--mu)}
+.sj .encfoot a{color:var(--ac);border-bottom:1.5px solid var(--ac);padding-bottom:1px}
 .sj .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}
 .sj .pcard{border:1px solid var(--rl);background:#fff;padding:22px;display:flex;flex-direction:column;border-radius:2px;transition:border-color .2s}
 .sj .pcard:hover{border-color:var(--ac)}
