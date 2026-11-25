@@ -127,6 +127,7 @@ const schemaData = {
         'https://www.elmostrador.cl/autor/danielreyes/',
         'https://www.instagram.com/subjetividades.cl/',
         'https://psicologiaclinicachile.cl/',
+        'https://www.linkedin.com/in/daniel-reyes-pace-aa25abab/',
       ],
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
