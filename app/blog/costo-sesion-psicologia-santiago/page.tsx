@@ -35,6 +35,29 @@ export const metadata: Metadata = {
   },
 };
 
+const faqs = [
+  {
+    q: '¿Cuánto cuesta una sesión de psicología en Santiago en 2026?',
+    a: 'En Santiago, el precio de una sesión de psicología varía entre $36.000 y $120.000 CLP según el profesional, su formación y la modalidad (presencial u online). El arancel mínimo sugerido por el Colegio de Psicólogos de Chile, vigente desde febrero de 2026, es $36.000 CLP; es una referencia gremial y no el valor de SUBJETIVIDADES. El rango más común para psicólogos con especialización y experiencia es $60.000–$90.000 CLP por sesión de 50–60 minutos.',
+  },
+  {
+    q: '¿Cuánto cuesta la primera sesión en SUBJETIVIDADES?',
+    a: 'En SUBJETIVIDADES, la sesión individual cuesta desde $50.000 y la terapia de pareja, desde $60.000. La primera sesión incluye evaluación y definición de objetivos del proceso. Emitimos boleta de honorarios para que puedas solicitar reembolso a tu Isapre.',
+  },
+  {
+    q: '¿La terapia de pareja es más cara que la individual?',
+    a: 'En muchos centros sí, porque la sesión de pareja suele durar más (70-80 minutos) y requiere mayor preparación del profesional. En SUBJETIVIDADES, la terapia de pareja cuesta desde $60.000 y la sesión individual, desde $50.000.',
+  },
+  {
+    q: '¿Cuánto reembolsa la Isapre por psicología?',
+    a: 'El reembolso varía según tu Isapre y tu plan. En términos generales, puede ser entre el 20% y el 50% del arancel FONASA. Te recomendamos consultar directamente con tu Isapre ingresando el código de prestación de psicología (consulta psicológica) para obtener el detalle exacto de tu plan.',
+  },
+  {
+    q: '¿Cubre FONASA las sesiones de psicología privada?',
+    a: 'En la red pública (CESFAM), la atención psicológica es gratuita para todos los tramos de FONASA. Además, los tramos B, C y D pueden comprar bonos de la Modalidad Libre Elección para atenderse con psicólogos particulares que tengan convenio con FONASA, pagando solo el copago. La boleta de honorarios sirve para el reembolso en Isapres y seguros complementarios, no en FONASA.',
+  },
+];
+
 const schemaData = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -60,32 +83,11 @@ const schemaData = {
     },
     {
       '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: '¿Cuánto cuesta una sesión de psicología en Santiago en 2026?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'En Santiago, el precio de una sesión de psicología varía entre $36.000 y $120.000 CLP según el profesional, su formación y la modalidad (presencial u online). El arancel mínimo sugerido por el Colegio de Psicólogos de Chile, vigente desde febrero de 2026, es $36.000 CLP; es una referencia gremial y no el valor de SUBJETIVIDADES. El rango más común para psicólogos con especialización y experiencia es $60.000–$90.000 CLP por sesión de 50–60 minutos.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Cuánto reembolsa la Isapre por una sesión de psicología?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'El reembolso depende de tu plan de Isapre. En general, las Isapres reembolsan entre el 20% y el 50% del arancel FONASA del prestador. Para acceder al reembolso, necesitas boleta de honorarios del psicólogo. En SUBJETIVIDADES emitimos boleta en cada sesión.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '¿Cubre FONASA las sesiones de psicología privada?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'En la red pública (CESFAM), la atención psicológica es gratuita para todos los tramos de FONASA. Además, los tramos B, C y D pueden comprar bonos de la Modalidad Libre Elección para atenderse con psicólogos particulares que tengan convenio con FONASA, pagando solo el copago. La boleta de honorarios sirve para el reembolso en Isapres y seguros complementarios, no en FONASA.',
-          },
-        },
-      ],
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
     },
   ],
 };
@@ -213,20 +215,7 @@ export default function CostoSesionPage() {
         <section className="mt-14 border-t border-slate-100 pt-12">
           <h2 className="text-[22px] font-bold text-slate-900 mb-8">Preguntas frecuentes</h2>
           <div className="space-y-6">
-            {[
-              {
-                q: '¿Cuánto cuesta la primera sesión en SUBJETIVIDADES?',
-                a: 'Contáctanos directamente para conocer nuestras tarifas actualizadas. La primera sesión incluye evaluación y definición de objetivos del proceso. Emitimos boleta de honorarios para que puedas solicitar reembolso a tu Isapre.',
-              },
-              {
-                q: '¿La terapia de pareja es más cara que la individual?',
-                a: 'En muchos centros sí, porque la sesión de pareja suele durar más (70-80 minutos) y requiere mayor preparación del profesional. En SUBJETIVIDADES la terapia de pareja tiene un precio diferenciado — contáctanos para conocerlo.',
-              },
-              {
-                q: '¿Cuánto reembolsa la Isapre por psicología?',
-                a: 'El reembolso varía según tu Isapre y tu plan. En términos generales, puede ser entre el 20% y el 50% del arancel FONASA. Te recomendamos consultar directamente con tu Isapre ingresando el código de prestación de psicología (consulta psicológica) para obtener el detalle exacto de tu plan.',
-              },
-            ].map(({ q, a }) => (
+            {faqs.map(({ q, a }) => (
               <div key={q}>
                 <h3 className="text-base font-semibold text-slate-800 mb-2">{q}</h3>
                 <p className="text-[15px] text-slate-500 leading-relaxed">{a}</p>

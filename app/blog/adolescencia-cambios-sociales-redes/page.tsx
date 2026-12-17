@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     url: 'https://subjetividades.cl/blog/adolescencia-cambios-sociales-redes',
     type: 'article',
     locale: 'es_CL',
-    authors: ['Subjetividades. Psicología Clínica'],
+    authors: ['Daniel Reyes Pace'],
     images: [
       {
         url: 'https://subjetividades.cl/daniel-reyes/photos/adolescente-consulta.jpg',
@@ -47,12 +47,15 @@ const schemaData = {
       dateModified: '2026-08-04',
       inLanguage: 'es-CL',
       author: {
-        '@type': 'Organization',
-        name: 'Subjetividades. Psicología Clínica',
-        url: 'https://subjetividades.cl',
+        '@type': 'Person',
+        '@id': 'https://subjetividades.cl/#dr-daniel-reyes',
+        name: 'Daniel Reyes Pace',
+        jobTitle: 'Psicólogo clínico, Director SUBJETIVIDADES',
+        url: 'https://subjetividades.cl/prensa',
       },
       publisher: {
-        '@type': 'MedicalBusiness',
+        '@type': 'MedicalClinic',
+        '@id': 'https://subjetividades.cl/#clinic',
         name: 'Subjetividades. Psicología Clínica',
         url: 'https://subjetividades.cl',
       },
@@ -125,8 +128,8 @@ export default function AdolescenciaCambiosSocialesRedesPage() {
             La adolescencia siempre ha sido una etapa de cambios. Hoy, además, transcurre dentro de una sociedad que cambia a gran velocidad: eso es exigente para todos —también para los adultos— y los adolescentes lo transitan con menos años de experiencia a cuestas. No se trata de una “generación en crisis”, sino de una etapa a acompañar en un contexto nuevo.
           </p>
           <div className="mt-5 pt-5 border-t border-slate-100">
-            <div className="text-sm font-semibold text-slate-800">Equipo de SUBJETIVIDADES</div>
-            <div className="text-[13px] text-slate-400">Centro de Psicología Clínica · Ñuñoa, Santiago</div>
+            <div className="text-sm font-semibold text-slate-800">Daniel Reyes Pace</div>
+            <div className="text-[13px] text-slate-400">Psicólogo clínico · Doctor en Psicología, U. de Chile · Director de SUBJETIVIDADES</div>
           </div>
         </header>
 
