@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DANIEL_SAME_AS } from '@/lib/person';
 import SjNav from '@/components/SjNav';
 import WhatsAppLink from '@/components/WhatsAppLink';
 import { waHref, WA_MESSAGES, CTA_LABEL } from '@/lib/whatsapp';
@@ -123,12 +124,7 @@ const schemaData = {
       description:
         'Psicólogo clínico con doctorado de la Universidad de Chile y más de 20 años de experiencia. Consultor internacional especializado en psicoterapia basada en evidencia.',
       worksFor: { '@id': `${BASE_URL}/#clinic` },
-      sameAs: [
-        'https://www.elmostrador.cl/autor/danielreyes/',
-        'https://www.instagram.com/subjetividades.cl/',
-        'https://psicologiaclinicachile.cl/',
-        'https://www.linkedin.com/in/daniel-reyes-pace-aa25abab/',
-      ],
+      sameAs: DANIEL_SAME_AS,
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
         credentialCategory: 'Doctorado en Psicología',

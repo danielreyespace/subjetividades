@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { DANIEL_SAME_AS } from '@/lib/person';
 import SjNav from '@/components/SjNav';
 import DanielReyes_WhatsAppFloat from '@/components/sections/DanielReyes_WhatsAppFloat';
 import {
@@ -63,14 +64,7 @@ const schemaData = {
     name: 'Universidad de Chile',
   },
   url: `${BASE_URL}/prensa`,
-  sameAs: [
-    'https://www.elmostrador.cl/autor/danielreyes/',
-    'https://facso.uchile.cl/noticias/93053/daniel-reyes-el-caso-de-belen-y-la-educacion-sexual',
-    'https://ediciones.uahurtado.cl/producto/politica-y-debates-en-educacion-sexual/',
-    'https://unesdoc.unesco.org/ark:/48223/pf0000369032',
-    'https://www.flacso.org.ar/wp-content/uploads/2022/07/Guia-de-pedagogia-virtual-de-la-EIS-FLACSO-UNESCO.pdf',
-    'https://www.linkedin.com/in/daniel-reyes-pace-aa25abab/',
-  ],
+  sameAs: DANIEL_SAME_AS,
 };
 
 const navLinks: [string, string][] = [
