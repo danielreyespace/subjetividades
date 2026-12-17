@@ -48,11 +48,13 @@ export const metadata: Metadata = {
 const schemaData = {
   '@context': 'https://schema.org',
   '@type': 'Person',
+  '@id': `${BASE_URL}/#dr-daniel-reyes`,
   name: 'Daniel Reyes Pace',
   honorificPrefix: 'Dr.',
   jobTitle: 'Director Clínico',
   worksFor: {
-    '@type': 'MedicalBusiness',
+    '@type': 'MedicalClinic',
+    '@id': `${BASE_URL}/#clinic`,
     name: 'Subjetividades. Psicología Clínica',
     url: BASE_URL,
   },

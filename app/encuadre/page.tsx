@@ -36,7 +36,8 @@ const schemaData = {
   url: `${BASE_URL}/encuadre`,
   isPartOf: { '@type': 'WebSite', name: 'Subjetividades. Psicología Clínica', url: BASE_URL },
   publisher: {
-    '@type': 'MedicalBusiness',
+    '@type': 'MedicalClinic',
+    '@id': `${BASE_URL}/#clinic`,
     name: 'Subjetividades. Psicología Clínica',
     url: BASE_URL,
     address: {

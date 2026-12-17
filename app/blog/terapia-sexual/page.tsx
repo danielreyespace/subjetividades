@@ -47,12 +47,15 @@ const schemaData = {
       dateModified: '2026-06-15',
       inLanguage: 'es-CL',
       author: {
-        '@type': 'Physician',
+        '@type': 'Person',
+        '@id': 'https://subjetividades.cl/#dr-daniel-reyes',
         name: 'Daniel Reyes Pace',
         jobTitle: 'Psicólogo clínico, Director SUBJETIVIDADES',
+        url: 'https://subjetividades.cl/prensa',
       },
       publisher: {
-        '@type': 'MedicalBusiness',
+        '@type': 'MedicalClinic',
+        '@id': 'https://subjetividades.cl/#clinic',
         name: 'Subjetividades. Psicología Clínica',
         url: 'https://subjetividades.cl',
       },
