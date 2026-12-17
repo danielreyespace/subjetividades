@@ -42,7 +42,7 @@ const schemaData = {
       '@type': 'Article',
       headline: '¿Cuánto cuesta una sesión de psicología en Santiago 2026?',
       datePublished: '2025-04-02',
-      dateModified: '2026-05-26',
+      dateModified: '2026-12-17',
       inLanguage: 'es-CL',
       author: {
         '@type': 'Person',
@@ -66,7 +66,7 @@ const schemaData = {
           name: '¿Cuánto cuesta una sesión de psicología en Santiago en 2026?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'En Santiago, el precio de una sesión de psicología varía entre $36.000 y $120.000 CLP según el profesional, su formación y la modalidad (presencial u online). El arancel sugerido por el Colegio de Psicólogos de Chile vigente desde febrero de 2026 es $36.000 CLP. El rango más común para psicólogos con especialización y experiencia es $60.000–$90.000 CLP por sesión de 50–60 minutos.',
+            text: 'En Santiago, el precio de una sesión de psicología varía entre $36.000 y $120.000 CLP según el profesional, su formación y la modalidad (presencial u online). El arancel mínimo sugerido por el Colegio de Psicólogos de Chile, vigente desde febrero de 2026, es $36.000 CLP; es una referencia gremial y no el valor de SUBJETIVIDADES. El rango más común para psicólogos con especialización y experiencia es $60.000–$90.000 CLP por sesión de 50–60 minutos.',
           },
         },
         {
@@ -109,7 +109,7 @@ export default function CostoSesionPage() {
         <header className="mb-10">
           <div className="flex items-center gap-3 mb-4">
             <span className="text-[12px] font-semibold text-teal-600 bg-teal-50 px-2.5 py-1 rounded-md">Información práctica</span>
-            <span className="text-[12px] text-slate-400">Actualizado mayo 2026 · 5 min lectura</span>
+            <span className="text-[12px] text-slate-400">Actualizado diciembre 2026 · 5 min lectura</span>
           </div>
           <h1 className="text-[clamp(26px,4vw,38px)] font-bold text-slate-900 leading-tight tracking-tight mb-5">
             ¿Cuánto cuesta una sesión de psicología en Santiago 2026?
@@ -126,7 +126,7 @@ export default function CostoSesionPage() {
         <article className="prose prose-slate max-w-none">
           <h2 className="text-[22px] font-bold text-slate-900 mt-2 mb-4">Rangos de precio en Santiago (2026)</h2>
           <p className="text-[16px] text-slate-600 leading-relaxed mb-6">
-            El precio de una sesión de psicología en Santiago varía considerablemente. Los factores que más influyen son: nivel de formación del profesional, años de experiencia, tipo de especialización y modalidad de atención. El <strong>Colegio de Psicólogos de Chile fijó el arancel sugerido en $36.000 CLP desde febrero de 2026</strong>.
+            El precio de una sesión de psicología en Santiago varía considerablemente. Los factores que más influyen son: nivel de formación del profesional, años de experiencia, tipo de especialización y modalidad de atención. El <strong>Colegio de Psicólogos de Chile fijó el arancel mínimo sugerido en $36.000 CLP desde febrero de 2026</strong>. Es una referencia del gremio, no el valor de SUBJETIVIDADES.
           </p>
 
           <div className="overflow-x-auto mb-8">
@@ -154,7 +154,11 @@ export default function CostoSesionPage() {
           </div>
 
           <p className="text-[15px] text-slate-500 italic mb-8">
-            * Precios referenciales 2026. Arancel mínimo sugerido por el Colegio de Psicólogos de Chile vigente desde febrero 2026: $36.000 CLP. Pueden variar según el profesional y el centro. Corresponden a sesiones individuales de 50–60 minutos.
+            * Precios referenciales 2026. Arancel mínimo sugerido por el Colegio de Psicólogos de Chile vigente desde febrero 2026: $36.000 CLP (referencia gremial, no el valor de SUBJETIVIDADES). Pueden variar según el profesional y el centro. Corresponden a sesiones individuales de 50–60 minutos.
+          </p>
+
+          <p className="text-[16px] text-slate-600 leading-relaxed mb-8">
+            En SUBJETIVIDADES, la sesión individual cuesta desde $50.000 y la terapia de pareja, desde $60.000.
           </p>
 
           <h2 className="text-[22px] font-bold text-slate-900 mt-10 mb-4">¿Qué incluye el precio de una sesión?</h2>

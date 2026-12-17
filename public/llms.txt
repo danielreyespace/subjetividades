@@ -9,6 +9,7 @@ SUBJETIVIDADES es un centro de psicología clínica fundado y dirigido por Danie
 **Modalidades:** Presencial (Ñuñoa, Santiago) y online (todo Chile)
 **Horario:** Lunes a viernes, 08:00–18:00
 **Isapres (reembolso con boleta):** Banmédica, Colmena, Consalud, Cruz Blanca, Nueva Masvida, Vida Tres; también seguros complementarios. Valores especiales para usuarios de Fonasa según tramo.
+**Valores:** Sesión individual desde $50.000; terapia de pareja desde $60.000. El valor de $36.000 que aparece en el blog es el arancel mínimo sugerido por el Colegio de Psicólogos de Chile, no el valor de SUBJETIVIDADES.
 **Ficha en Google Maps:** https://maps.google.com/?cid=12037037789320556678
 
 ## Servicios clínicos
@@ -38,7 +39,7 @@ SUBJETIVIDADES es un centro de psicología clínica fundado y dirigido por Danie
 - [Terapia sexual: medio siglo de una disciplina clínica](https://subjetividades.cl/blog/terapia-sexual): Qué es la terapia sexual, su origen y cómo se trabaja hoy.
 - [¿Cuándo ir al psicólogo? 7 señales de que necesitas apoyo profesional](https://subjetividades.cl/blog/cuando-ir-al-psicologo): Señales concretas para buscar ayuda psicológica, con recursos de crisis.
 - [¿Psicólogo o psiquiatra? Guía práctica para saber cuál necesitas](https://subjetividades.cl/blog/diferencia-psicologo-psiquiatra): Diferencias, cuándo recurrir a cada uno y cómo trabajan juntos.
-- [¿Cuánto cuesta una sesión de psicología en Santiago 2026?](https://subjetividades.cl/blog/costo-sesion-psicologia-santiago): Rangos de precio en Santiago (arancel mínimo sugerido $36.000 CLP) y reembolso de Isapre.
+- [¿Cuánto cuesta una sesión de psicología en Santiago 2026?](https://subjetividades.cl/blog/costo-sesion-psicologia-santiago): Rangos de precio en Santiago, el arancel mínimo sugerido por el Colegio de Psicólogos ($36.000 CLP, no es el valor de SUBJETIVIDADES) y reembolso de Isapre.
 - [Terapia de pareja en Santiago: cómo funciona y qué esperar](https://subjetividades.cl/blog/terapia-de-pareja-como-funciona): Primera sesión, duración y efectividad de la terapia de pareja.
 
 ## Preguntas frecuentes
@@ -53,6 +54,7 @@ SUBJETIVIDADES es un centro de psicología clínica fundado y dirigido por Danie
 ## Optional
 
 - [Contenido completo para IA](https://subjetividades.cl/llms-full.txt): Versión extendida con el detalle de servicios, preguntas frecuentes por servicio y resúmenes del blog.
+- [Encuadre y consentimiento informado](https://subjetividades.cl/encuadre): Cómo trabaja SUBJETIVIDADES y los acuerdos del proceso terapéutico: confidencialidad, ficha clínica (Ley 20.584), atención online, honorarios, terapia de pareja y con adolescentes.
 - [Prensa](https://subjetividades.cl/prensa): Publicaciones académicas, columnas de opinión y apariciones en medios de Daniel Reyes Pace.
 - [Contacto](https://subjetividades.cl/#contacto): Formulario de contacto.
 - [Sitemap](https://subjetividades.cl/sitemap.xml)

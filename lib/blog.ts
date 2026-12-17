@@ -139,11 +139,11 @@ export const blogPosts: BlogPost[] = [
     slug: 'costo-sesion-psicologia-santiago',
     title: '¿Cuánto cuesta una sesión de psicología en Santiago 2026?',
     excerpt:
-      'El costo de la terapia es una de las primeras preguntas que recibimos. Explicamos los rangos de precio reales en 2026 (arancel mínimo $36.000 CLP) y cómo el reembolso de Isapre puede reducir el costo.',
-    date: 'Actualizado mayo 2026',
+      'El costo de la terapia es una de las primeras preguntas que recibimos. Explicamos los rangos de precio reales en 2026 (arancel mínimo sugerido por el Colegio de Psicólogos: $36.000 CLP) y cómo el reembolso de Isapre puede reducir el costo.',
+    date: 'Actualizado diciembre 2026',
     readTime: '5 min',
     category: 'Información práctica',
-    lastModified: '2026-05-26',
+    lastModified: '2026-12-17',
   },
   {
     slug: 'terapia-de-pareja-como-funciona',

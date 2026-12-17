@@ -30,6 +30,10 @@ Cuatro áreas de atención, con objetivos definidos desde la primera sesión: te
 
 Se emite boleta para reembolso en Banmédica, Colmena, Consalud, Cruz Blanca, Nueva Masvida y Vida Tres, y en seguros complementarios. Para usuarios de Fonasa hay valores especiales dependiendo del tramo.
 
+### Valores
+
+Sesión individual desde $50.000; terapia de pareja desde $60.000. El valor de $36.000 que aparece en el blog es el arancel mínimo sugerido por el Colegio de Psicólogos de Chile, no el valor de SUBJETIVIDADES.
+
 ### Preguntas frecuentes
 
 **¿Cómo es la primera sesión?**
@@ -318,13 +322,15 @@ Nota de crisis: Si tienes pensamientos de hacerte daño, llama al Fono Salud Res
 **URL:** https://subjetividades.cl/blog/costo-sesion-psicologia-santiago
 **Autor:** Daniel Reyes Pace
 **Publicado:** 2 de abril, 2025
-**Actualizado:** 26 de mayo, 2026
+**Actualizado:** 17 de diciembre, 2026
 
 Rangos de precio (sesión individual 50–60 min, vigentes 2026):
-- Psicólogo recién titulado: $36.000–$50.000 CLP (arancel mínimo sugerido Colegio de Psicólogos desde febrero 2026: $36.000 CLP)
+- Psicólogo recién titulado: $36.000–$50.000 CLP (arancel mínimo sugerido por el Colegio de Psicólogos desde febrero 2026: $36.000 CLP; es una referencia gremial, no el valor de SUBJETIVIDADES)
 - Psicólogo con magíster o especialización: $55.000–$80.000 CLP
 - Psicólogo clínico con doctorado y experiencia: $80.000–$120.000 CLP
 - Psicología online (general): $40.000–$70.000 CLP
+
+En SUBJETIVIDADES, la sesión individual cuesta desde $50.000 y la terapia de pareja, desde $60.000.
 
 **Reembolso Isapre:** 20%–50% del arancel FONASA, dependiendo del plan. Requiere boleta de honorarios.
 
@@ -352,6 +358,14 @@ Rangos de precio (sesión individual 50–60 min, vigentes 2026):
 
 ---
 
+## Encuadre y consentimiento informado
+
+**URL:** https://subjetividades.cl/encuadre
+
+Documento que describe cómo trabaja SUBJETIVIDADES y los acuerdos que sostienen el proceso terapéutico: confidencialidad, ficha clínica (Ley 20.584), atención online, honorarios, terapia de pareja y con adolescentes.
+
+---
+
 ## Información institucional
 
 **Nombre:** Subjetividades. Psicología Clínica
@@ -364,5 +378,6 @@ Rangos de precio (sesión individual 50–60 min, vigentes 2026):
 **Modalidades:** Presencial (Ñuñoa, Santiago) y online (todo Chile)
 **Servicios:** Terapia individual, terapia de pareja, terapia sexual, terapia para adolescentes
 **Isapres:** Banmédica, Colmena, Consalud, Cruz Blanca, Nueva Masvida, Vida Tres
+**Valores:** Sesión individual desde $50.000; terapia de pareja desde $60.000.
 **Reseñas:** Más de 60 reseñas en Google Maps (https://maps.google.com/?cid=12037037789320556678)
 **Instagram:** https://www.instagram.com/subjetividades.cl/
