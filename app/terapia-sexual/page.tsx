@@ -54,6 +54,19 @@ const faqs = [
     q: '¿La modalidad online es efectiva?',
     a: 'Sí. Como el trabajo en sesión es conversacional y los ejercicios se realizan en privado, la videollamada permite desarrollar el proceso completo con resultados comparables a la atención presencial.',
   },
+  {
+    q: '¿La terapia sexual ayuda con los problemas de erección?',
+    a: 'Sí, sobre todo cuando influyen la ansiedad de desempeño, el estrés o la relación de pareja, por ejemplo si la erección es normal a solas y falla en los encuentros. Si la dificultad es persistente, conviene además una evaluación médica que incluya un control cardiovascular. Ambos tratamientos se pueden combinar.',
+  },
+  {
+    q: '¿Qué se hace cuando uno tiene más deseo que el otro?',
+    a: 'Se trabaja la diferencia con la pareja, sin partir de la idea de que uno de los dos es el problema. Se revisa qué afecta el deseo de cada uno, como el cansancio, los conflictos, los medicamentos o la etapa de vida, y cómo se conversa y se vive la intimidad. La meta es un acuerdo satisfactorio para ambos, no una frecuencia determinada.',
+  },
+  {
+    q: '¿Se trata la eyaculación precoz en terapia sexual?',
+    a: 'Sí. Se combinan técnicas para reconocer y modular la excitación con trabajo sobre la ansiedad de desempeño y, cuando hay pareja, con su participación. En algunos casos se suma un tratamiento farmacológico indicado por un médico.',
+    more: { text: 'Más sobre el tratamiento', href: '/blog/tratamiento-eyaculacion-precoz' },
+  },
 ];
 
 const schemaData = {

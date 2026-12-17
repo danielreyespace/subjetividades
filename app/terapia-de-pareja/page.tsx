@@ -54,6 +54,15 @@ const faqs = [
     q: '¿Tiene cobertura de Isapre?',
     a: 'Se emite boleta de honorarios para solicitar reembolso en Isapre y en seguros complementarios de salud.',
   },
+  {
+    q: '¿Sirve la terapia de pareja después de una infidelidad?',
+    a: 'Puede servir, tanto para reconstruir la relación como para decidir separarse entendiendo qué pasó. En un estudio que siguió durante cinco años a parejas que hicieron terapia, algo más de la mitad de las que habían vivido una infidelidad revelada seguía junta, aunque la muestra era pequeña. El trabajo parte por contener la crisis, sigue con comprender cómo se llegó a ese punto y termina en una decisión.',
+    link: { text: 'un estudio', href: '/blog/infidelidad-reconstruir-pareja' },
+  },
+  {
+    q: '¿Y si uno de los dos no está seguro de querer seguir?',
+    a: 'También es motivo de consulta. La terapia no supone que la pareja deba continuar: puede ayudar a decidirlo con más claridad y, si la decisión es separarse, a hacerlo con cuidado, sobre todo cuando hay hijos.',
+  },
 ];
 
 const schemaData = {

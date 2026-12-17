@@ -28,8 +28,29 @@ export interface ServiceContent {
   teamIntro: string;
   team: TeamMember[];
   reviews: Review[];
-  faqs: { q: string; a: string }[];
+  faqs: FaqItem[];
   ctaH: string;
+}
+
+// Pregunta frecuente. `a` es el texto de la respuesta (el mismo que va al FAQPage del JSON-LD).
+// `link` enlaza un fragmento literal de `a`; `more` agrega un enlace aparte, bajo la respuesta.
+export interface FaqItem {
+  q: string;
+  a: string;
+  link?: { text: string; href: string };
+  more?: { text: string; href: string };
+}
+
+function faqAnswer({ a, link }: FaqItem) {
+  const i = link ? a.indexOf(link.text) : -1;
+  if (!link || i < 0) return a;
+  return (
+    <>
+      {a.slice(0, i)}
+      <a href={link.href}>{link.text}</a>
+      {a.slice(i + link.text.length)}
+    </>
+  );
 }
 
 const navLinks: [string, string][] = [
@@ -158,7 +179,11 @@ export default function ServiceRedesign({ c }: { c: ServiceContent }) {
           <h2 style={{ marginBottom: 10 }}>Preguntas frecuentes</h2>
           <div className="faq">
             {c.faqs.map((f) => (
-              <div key={f.q} className="qa"><h3>{f.q}</h3><p>{f.a}</p></div>
+              <div key={f.q} className="qa">
+                <h3>{f.q}</h3>
+                <p>{faqAnswer(f)}</p>
+                {f.more && <p><a href={f.more.href}>{f.more.text} →</a></p>}
+              </div>
             ))}
           </div>
         </div>

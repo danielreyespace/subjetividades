@@ -123,6 +123,7 @@
 .sj .faq .qa{padding:18px 0;border-top:1px solid var(--rl)}
 .sj .faq h3{font-size:17px;letter-spacing:-.4px;font-weight:700}
 .sj .faq .qa p{font-size:14.5px;color:var(--mu);margin-top:7px;line-height:1.62}
+.sj .faq .qa p a{color:var(--ac);text-decoration:underline;text-underline-offset:2px}
 
 /* CONTACTO */
 .sj .cont{background:var(--dk);color:#F0EEE8;padding:60px 34px}
